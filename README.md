@@ -3,7 +3,7 @@
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,50:6a3093,100:00c6ff&height=170&section=header&text=Edilson%20Moraes&fontSize=36&fontColor=ffffff&fontAlignY=32&animation=fadeIn&desc=Full%20Stack%20Developer%20%C2%B7%20Data%20Analyst&descAlignY=52&descSize=16&descColor=ffffff" width="100%"/>
 
-**Full Stack Developer | React | Next.js | TypeScript | Node.js | JavaScript | Python | SQL | Power BI | Excel | n8n | Claude Code | AI-Assisted Development | Data Analytics & IA.**
+**Full Stack Developer, React, Next.js, TypeScript, Node.js, JavaScript, Python, SQL, Power BI, Excel, n8n, Claude Code, AI-Assisted Development, Data Analytics & IA.**
 
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-blue?logo=linkedin)](https://www.linkedin.com/in/edilson-moraes-047128408/)
@@ -23,7 +23,7 @@
 
 ## Sobre mim
 
-Desenvolvedor Full Stack graduado em **Análise e Desenvolvimento de Sistemas**, cursando pós-graduação em **Data Analytics & IA**. Construo aplicações web do front ao back e transformo dados em decisão — dashboards, automações e modelos preditivos. Interesse constante em unir desenvolvimento de software, análise de dados e inteligência artificial em soluções que resolvem problemas reais.
+Desenvolvedor Full Stack graduado em **Análise e Desenvolvimento de Sistemas**, cursando pós-graduação em **Data Analytics & IA**, MBA **Inteligência Artificial Automação para Negócios**. Construo aplicações web do front ao back e transformo dados em decisão — dashboards, automações e modelos preditivos. Interesse constante em unir desenvolvimento de software, análise de dados e inteligência artificial em soluções que resolvem problemas reais.
 
 ## Stack
 
